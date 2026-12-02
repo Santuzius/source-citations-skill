@@ -1,9 +1,9 @@
 ---
-name: persistent-source-notes
+name: source-citations
 description: How to link and cite sources in anything that lasts - links on facts, figures and prices in Markdown, Word, HTML and spreadsheets, only on wording the linked page states, and full references in code comments, docstrings and notebooks with the short citation form in running text. Use whenever a written answer, document, comment, docstring or notebook cell states facts taken from a source.
 ---
 
-# Persistent source notes
+# Source citations
 
 ## Links in documents
 
